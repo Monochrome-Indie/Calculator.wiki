@@ -5,7 +5,7 @@
 > 
 ```
 Currently you can perform basic arithmetic with this tool.
-You can do so by typing the calculation (without spaces) like so: `> 9*3` this should output: `27`
+You can do so by typing the calculation (with or  without spaces) like so: `> 9*3` this should output: `27`
 
 This calculator supports all basic arithmetic operators (+, -, *, /)
 ---
