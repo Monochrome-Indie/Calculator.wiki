@@ -1,6 +1,6 @@
-# Welcome to the Calculator wiki!
+# Calculator Wiki!
 
-## Roadmap
+## [Roadmap](roadmap)
 #### More Operators
 I am hoping to add more mathematical operators:
 - **Square** written as `sq <query>`
